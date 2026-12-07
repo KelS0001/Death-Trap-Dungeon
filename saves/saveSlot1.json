@@ -1,0 +1,19 @@
+{
+    "player_name": "Ben",
+    "current_room": "1",
+    "skill": 10,
+    "initial_skill": 10,
+    "stamina": 18,
+    "initial_stamina": 18,
+    "luck": 9,
+    "initial_luck": 9,
+    "gold": 0,
+    "provisions": 10,
+    "inventory": [
+        "Broadsword",
+        "Leather Armour"
+    ],
+    "flags": {
+        "bloodbeast_clue_read": false
+    }
+}

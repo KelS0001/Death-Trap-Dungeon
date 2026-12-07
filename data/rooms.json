@@ -1,0 +1,11 @@
+{
+    "1": {
+        "title": "The Mouth of the Labyrinth",
+        "description": "You stand at the entrance of Baron Sukumvit's Deathtrap Dungeon.",
+        "exits": {
+            "north": "2"
+        },
+        "monsters": [],
+        "events": []
+    }
+}

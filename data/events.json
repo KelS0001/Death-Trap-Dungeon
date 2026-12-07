@@ -1,0 +1,6 @@
+{
+    "pit_trap": {
+        "description": "The floor gives way beneath your feet!",
+        "stamina_change": -2
+    }
+}
