@@ -1,0 +1,558 @@
+{
+  "nodes": {
+    "start": [
+      338,
+      1268
+    ],
+    "passageway": [
+      240,
+      1222
+    ],
+    "tunnel": [
+      440,
+      1222
+    ],
+    "caveman_alcove": [
+      292,
+      1190
+    ],
+    "underpass": [
+      85,
+      1222
+    ],
+    "cellar": [
+      560,
+      1222
+    ],
+    "iron_bell_passage": [
+      165,
+      1222
+    ],
+    "giant_sporeball_corridor": [
+      494,
+      1222
+    ],
+    "hobgoblin_guardroom": [
+      115,
+      1180
+    ],
+    "wooden_poles_chamber": [
+      150,
+      1135
+    ],
+    "flying_guardian_hall": [
+      275,
+      1105
+    ],
+    "heat_bamboo_passage": [
+      628,
+      1180
+    ],
+    "pit_rope_alcove": [
+      575,
+      1185
+    ],
+    "orc_guardhouse": [
+      555,
+      1128
+    ],
+    "dead_barbarian_trap": [
+      430,
+      1105
+    ],
+    "giant_fly_cavern": [
+      325,
+      985
+    ],
+    "ring_of_wishes_niche": [
+      225,
+      1058
+    ],
+    "blue_light_spirit": [
+      215,
+      992
+    ],
+    "rock_grub_tunnel": [
+      125,
+      942
+    ],
+    "mirror_dead_end": [
+      60,
+      940
+    ],
+    "mirror_demon_chamber": [
+      110,
+      820
+    ],
+    "starving_rats_lair": [
+      205,
+      780
+    ],
+    "skull_platform_room": [
+      270,
+      830
+    ],
+    "hidden_trap_potion": [
+      237,
+      685
+    ],
+    "two_goblins_crossing": [
+      365,
+      860
+    ],
+    "ruby_orb_pit": [
+      440,
+      955
+    ],
+    "old_man_horath": [
+      545,
+      920
+    ],
+    "skeleton_warrior_crypt": [
+      560,
+      845
+    ],
+    "scroll_alcove": [
+      535,
+      820
+    ],
+    "rolling_boulder_corridor": [
+      607,
+      795
+    ],
+    "mushroom_cavern": [
+      472,
+      838
+    ],
+    "prisoner_cell": [
+      410,
+      805
+    ],
+    "sapphire_iron_key_room": [
+      435,
+      770
+    ],
+    "dead_orcs_passage": [
+      385,
+      740
+    ],
+    "throm_barbarian_hall": [
+      330,
+      705
+    ],
+    "stalactites_tunnel": [
+      330,
+      637
+    ],
+    "chamber_of_dead": [
+      65,
+      722
+    ],
+    "two_cave_trolls_cavern": [
+      245,
+      622
+    ],
+    "the_message_corridor": [
+      445,
+      722
+    ],
+    "scorpion_lair": [
+      560,
+      672
+    ],
+    "dwarf_trialmaster_chamber": [
+      525,
+      632
+    ],
+    "minotaur_arena": [
+      610,
+      610
+    ],
+    "insects_fake_passage": [
+      415,
+      590
+    ],
+    "servant_passage": [
+      325,
+      568
+    ],
+    "corrosive_slime_riverbank": [
+      540,
+      385
+    ],
+    "medusa_lair": [
+      90,
+      535
+    ],
+    "dead_elf_cavern": [
+      240,
+      470
+    ],
+    "leprechauns_corridor": [
+      110,
+      415
+    ],
+    "doppelganger_potion_room": [
+      320,
+      520
+    ],
+    "troglodytes_river": [
+      285,
+      395
+    ],
+    "brass_bell_alcove": [
+      330,
+      445
+    ],
+    "chasm_helmet_ledge": [
+      215,
+      350
+    ],
+    "basket_man_crossing": [
+      325,
+      288
+    ],
+    "sherubs_fountains": [
+      545,
+      465
+    ],
+    "imitator_pearl_chamber": [
+      515,
+      512
+    ],
+    "ivy_troll_woman_room": [
+      345,
+      250
+    ],
+    "pit_fiend_armory": [
+      405,
+      248
+    ],
+    "ninja_chamber": [
+      415,
+      205
+    ],
+    "trap_dead_end": [
+      505,
+      220
+    ],
+    "bloodbeast_lair": [
+      258,
+      205
+    ],
+    "manticore_hall": [
+      235,
+      128
+    ],
+    "gnome_trialmaster_exit": [
+      225,
+      70
+    ]
+  },
+  "links": [
+    [
+      "passageway",
+      "start"
+    ],
+    [
+      "start",
+      "tunnel"
+    ],
+    [
+      "caveman_alcove",
+      "start"
+    ],
+    [
+      "passageway",
+      "underpass"
+    ],
+    [
+      "cellar",
+      "tunnel"
+    ],
+    [
+      "iron_bell_passage",
+      "underpass"
+    ],
+    [
+      "cellar",
+      "giant_sporeball_corridor"
+    ],
+    [
+      "caveman_alcove",
+      "iron_bell_passage"
+    ],
+    [
+      "caveman_alcove",
+      "flying_guardian_hall"
+    ],
+    [
+      "hobgoblin_guardroom",
+      "iron_bell_passage"
+    ],
+    [
+      "hobgoblin_guardroom",
+      "wooden_poles_chamber"
+    ],
+    [
+      "flying_guardian_hall",
+      "wooden_poles_chamber"
+    ],
+    [
+      "giant_sporeball_corridor",
+      "heat_bamboo_passage"
+    ],
+    [
+      "giant_sporeball_corridor",
+      "pit_rope_alcove"
+    ],
+    [
+      "heat_bamboo_passage",
+      "orc_guardhouse"
+    ],
+    [
+      "dead_barbarian_trap",
+      "orc_guardhouse"
+    ],
+    [
+      "giant_fly_cavern",
+      "orc_guardhouse"
+    ],
+    [
+      "dead_barbarian_trap",
+      "flying_guardian_hall"
+    ],
+    [
+      "flying_guardian_hall",
+      "ring_of_wishes_niche"
+    ],
+    [
+      "blue_light_spirit",
+      "flying_guardian_hall"
+    ],
+    [
+      "blue_light_spirit",
+      "giant_fly_cavern"
+    ],
+    [
+      "blue_light_spirit",
+      "rock_grub_tunnel"
+    ],
+    [
+      "giant_fly_cavern",
+      "ruby_orb_pit"
+    ],
+    [
+      "mirror_dead_end",
+      "rock_grub_tunnel"
+    ],
+    [
+      "mirror_demon_chamber",
+      "rock_grub_tunnel"
+    ],
+    [
+      "mirror_demon_chamber",
+      "starving_rats_lair"
+    ],
+    [
+      "skull_platform_room",
+      "starving_rats_lair"
+    ],
+    [
+      "hidden_trap_potion",
+      "starving_rats_lair"
+    ],
+    [
+      "skull_platform_room",
+      "two_goblins_crossing"
+    ],
+    [
+      "ruby_orb_pit",
+      "two_goblins_crossing"
+    ],
+    [
+      "mushroom_cavern",
+      "two_goblins_crossing"
+    ],
+    [
+      "old_man_horath",
+      "ruby_orb_pit"
+    ],
+    [
+      "old_man_horath",
+      "skeleton_warrior_crypt"
+    ],
+    [
+      "mushroom_cavern",
+      "skeleton_warrior_crypt"
+    ],
+    [
+      "scroll_alcove",
+      "skeleton_warrior_crypt"
+    ],
+    [
+      "rolling_boulder_corridor",
+      "skeleton_warrior_crypt"
+    ],
+    [
+      "mushroom_cavern",
+      "prisoner_cell"
+    ],
+    [
+      "mushroom_cavern",
+      "sapphire_iron_key_room"
+    ],
+    [
+      "dead_orcs_passage",
+      "sapphire_iron_key_room"
+    ],
+    [
+      "dead_orcs_passage",
+      "throm_barbarian_hall"
+    ],
+    [
+      "hidden_trap_potion",
+      "throm_barbarian_hall"
+    ],
+    [
+      "stalactites_tunnel",
+      "throm_barbarian_hall"
+    ],
+    [
+      "chamber_of_dead",
+      "hidden_trap_potion"
+    ],
+    [
+      "hidden_trap_potion",
+      "two_cave_trolls_cavern"
+    ],
+    [
+      "stalactites_tunnel",
+      "two_cave_trolls_cavern"
+    ],
+    [
+      "stalactites_tunnel",
+      "the_message_corridor"
+    ],
+    [
+      "scorpion_lair",
+      "the_message_corridor"
+    ],
+    [
+      "dwarf_trialmaster_chamber",
+      "scorpion_lair"
+    ],
+    [
+      "dwarf_trialmaster_chamber",
+      "minotaur_arena"
+    ],
+    [
+      "dwarf_trialmaster_chamber",
+      "insects_fake_passage"
+    ],
+    [
+      "corrosive_slime_riverbank",
+      "dwarf_trialmaster_chamber"
+    ],
+    [
+      "insects_fake_passage",
+      "servant_passage"
+    ],
+    [
+      "medusa_lair",
+      "two_cave_trolls_cavern"
+    ],
+    [
+      "dead_elf_cavern",
+      "two_cave_trolls_cavern"
+    ],
+    [
+      "leprechauns_corridor",
+      "medusa_lair"
+    ],
+    [
+      "chasm_helmet_ledge",
+      "leprechauns_corridor"
+    ],
+    [
+      "doppelganger_potion_room",
+      "servant_passage"
+    ],
+    [
+      "doppelganger_potion_room",
+      "troglodytes_river"
+    ],
+    [
+      "brass_bell_alcove",
+      "dead_elf_cavern"
+    ],
+    [
+      "dead_elf_cavern",
+      "troglodytes_river"
+    ],
+    [
+      "chasm_helmet_ledge",
+      "troglodytes_river"
+    ],
+    [
+      "corrosive_slime_riverbank",
+      "troglodytes_river"
+    ],
+    [
+      "basket_man_crossing",
+      "troglodytes_river"
+    ],
+    [
+      "bloodbeast_lair",
+      "chasm_helmet_ledge"
+    ],
+    [
+      "corrosive_slime_riverbank",
+      "sherubs_fountains"
+    ],
+    [
+      "corrosive_slime_riverbank",
+      "imitator_pearl_chamber"
+    ],
+    [
+      "imitator_pearl_chamber",
+      "ivy_troll_woman_room"
+    ],
+    [
+      "basket_man_crossing",
+      "bloodbeast_lair"
+    ],
+    [
+      "basket_man_crossing",
+      "ivy_troll_woman_room"
+    ],
+    [
+      "ivy_troll_woman_room",
+      "pit_fiend_armory"
+    ],
+    [
+      "ivy_troll_woman_room",
+      "ninja_chamber"
+    ],
+    [
+      "ninja_chamber",
+      "pit_fiend_armory"
+    ],
+    [
+      "ninja_chamber",
+      "trap_dead_end"
+    ],
+    [
+      "bloodbeast_lair",
+      "ninja_chamber"
+    ],
+    [
+      "bloodbeast_lair",
+      "manticore_hall"
+    ],
+    [
+      "gnome_trialmaster_exit",
+      "manticore_hall"
+    ]
+  ]
+}

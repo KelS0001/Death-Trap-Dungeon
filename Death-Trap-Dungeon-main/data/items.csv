@@ -1,0 +1,9 @@
+item_id,name,type,effect,value
+1,Broadsword,weapon,skill+0,0
+2,Leather Armour,armour,stamina+0,0
+3,Potion of Skill,potion,restore_skill,1
+4,Potion of Strength,potion,restore_stamina,1
+5,Potion of Fortune,potion,restore_luck_plus_1,1
+6,Provision,food,stamina+4,10
+7,Bone,key_item,distract_guard_dogs,0
+8,Red Clue Book,clue,bloodbeast_weakness,0

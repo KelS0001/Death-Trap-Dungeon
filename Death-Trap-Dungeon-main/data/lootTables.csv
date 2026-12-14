@@ -1,0 +1,4 @@
+loot_id,monster_id,item_id,drop_chance,gold
+1,1,6,0.5,2
+2,12,8,1.0,0
+3,33,7,1.0,5
